@@ -28,6 +28,10 @@ Artificial Intelligence | Machine Learning | Software Engineering | Human-Center
 - Strengthening my knowledge of systems programming and software architecture
 - Building practical projects that combine software engineering and problem-solving
 
+## Projects
+
+- [ChiNoir](https://github.com/YusufBagisUIC/ChiNoir) · A browser-based detective game where players investigate two Chicago crime scenes and choose which clues to follow.
+
 ## Let's Connect
 
 I'm always interested in connecting with fellow developers, researchers, and people passionate about technology.
