@@ -1,6 +1,6 @@
 # Hey, I'm Yusuf!
 
-### Computer Science @ University of Illinois Chicago
+### UIC Computer Science Student | Human-Centered Engineering Research Assistant | Python Developer
 
 I'm a Computer Science student at the **University of Illinois Chicago (UIC)** with a concentration in Software Engineering. I'm passionate about building meaningful technology, solving complex problems, and exploring the intersection of **Artificial Intelligence, Machine Learning, and Software Development**.
 
