@@ -32,6 +32,8 @@ Artificial Intelligence | Machine Learning | Software Engineering | Human-Center
 
 - [ChiNoir](https://github.com/YusufBagisUIC/ChiNoir) · A browser-based detective game where players investigate two Chicago crime scenes and choose which clues to follow.
 
+- [Professor Review Analyzer](https://github.com/YusufBagisUIC/YusufBagisUIC/tree/main/professor-review-analyzer) · A Python tool that scores fictional student reviews and compares the results by professor and by gender label supplied in the CSV.
+
 ## Let's Connect
 
 I'm always interested in connecting with fellow developers, researchers, and people passionate about technology.
